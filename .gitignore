@@ -1,2 +1,36 @@
-flask-api/__pycache__/
-flask-api/services/__pycache__/
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+venv/
+env/
+.venv/
+
+# Build artifacts
+frontend/build/
+*.log
+npm-debug.log*
+
+# Environment files (never commit secrets)
+.env
+backend/.env
+flask-api/.env
+frontend/.env
+frontend/.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
